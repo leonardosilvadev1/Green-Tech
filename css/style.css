@@ -1,0 +1,343 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+@font-face{
+    font-family: 'Orbitron';
+    src: url("../Fontes/Orbitron-VariableFont_wght.ttf");
+    font-style: normal;
+}
+body{
+    font-family: 'Orbitron';
+    background-color: black;
+    color: rgb(7, 221, 7);
+}
+nav{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(32, 30, 30);
+}
+nav .titulo_home{
+    font-size: 60px;
+}
+.quadro{
+    display: flex;
+    justify-content: center;
+}
+.titulo_pagina{
+    font-size: 45px;
+    text-align: center;
+}
+.paragrafo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+    width: 850px;
+    height: 200px;
+    background-color: rgb(32, 30, 30);
+}
+.paragrafo p{
+    text-align: center;
+    font-size: 20px;
+}
+.home{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.home img{
+    margin-right: 10px;
+}
+.contato{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.instagram{
+    background-color: rgb(7, 221, 7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 90px;
+    width: 300px;
+    border-radius: 20px;
+}
+.instagram h3{
+    color: black;
+}
+.pagina_contato{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+form{
+    background-color: rgb(7, 221, 7);
+    color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 600px;
+    width: 600px;
+    border: none;
+    border-radius: 10px;
+}
+form input{
+    height: 40px;
+    width: 300px;
+    border: none;
+    border-radius: 10px;
+    margin-top: 5px;
+}
+textarea{
+    height: 150px;
+    width: 300px;
+    border-radius: 10px;
+    border: none;
+    font-size: 20px;
+}
+form button{
+    color: rgb(7, 221, 7);
+    background-color: black;
+    height: 40px;
+    width: 300px;
+    border: none;
+    border-radius: 10px;
+    font-size: 20px;
+}
+form button:hover{
+    cursor: pointer;
+    background-color: rgb(29, 29, 29);
+}
+footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(32, 30, 30);
+    height: 70px;
+}
+
+/*Responsividade*/
+@media(max-width: 440px){
+    nav .titulo_home{
+        font-size: 30px;
+    }
+    .titulo_pagina{
+        font-size: 30px;
+    }
+    .paragrafo{
+        width: 400px;
+        height: 300px;
+    }
+    .paragrafo p{
+        font-size: 16px;
+    }
+    form{
+        height: 700px;
+        width: 350px;
+    }
+    form input{
+        height: 50px;
+        width: 280px;
+        border-radius: 7px;
+    }
+    form textarea{
+        height: 150px;
+        width: 280px;
+        border-radius: 10px;
+        border: none;
+        font-size: 15px;
+    }
+    form button{
+        height: 50px;
+        width: 280px;
+        border-radius: 7px;
+    }
+    form label{
+        font-size: 15px;
+        text-align: center;
+    }
+    footer h3{
+        font-size: 15px;
+        text-align: center;
+    }
+}
+@media(max-width: 414px){
+    nav .titulo_home{
+        font-size: 30px;
+    }
+    .titulo_pagina{
+        font-size: 30px;
+    }
+    .paragrafo{
+        width: 400px;
+        height: 300px;
+    }
+    .paragrafo p{
+        font-size: 16px;
+    }
+    form{
+        height: 700px;
+        width: 350px;
+    }
+    form input{
+        height: 50px;
+        width: 280px;
+        border-radius: 7px;
+    }
+    form textarea{
+        height: 150px;
+        width: 280px;
+        border-radius: 10px;
+        border: none;
+        font-size: 15px;
+    }
+    form button{
+        height: 50px;
+        width: 280px;
+        border-radius: 7px;
+    }
+    form label{
+        font-size: 15px;
+        text-align: center;
+    }
+    footer h3{
+        font-size: 15px;
+        text-align: center;
+    }
+}
+@media(max-width: 390px){
+    nav .titulo_home{
+        font-size: 30px;
+    }
+    .titulo_pagina{
+        font-size: 30px;
+    }
+    .paragrafo{
+        width: 400px;
+        height: 300px;
+    }
+    .paragrafo p{
+        font-size: 16px;
+    }
+    form{
+        height: 700px;
+        width: 300px;
+    }
+    form input{
+        height: 50px;
+        width: 250px;
+        border-radius: 7px;
+    }
+    form textarea{
+        height: 150px;
+        width: 250px;
+        border-radius: 10px;
+        border: none;
+        font-size: 15px;
+    }
+    form button{
+        height: 50px;
+        width: 250px;
+        border-radius: 7px;
+    }
+    form label{
+        font-size: 15px;
+        text-align: center;
+    }
+    footer h3{
+        font-size: 15px;
+        text-align: center;
+    }
+}
+@media(max-width: 360px){
+    nav .titulo_home{
+        font-size: 30px;
+    }
+    .titulo_pagina{
+        font-size: 30px;
+    }
+    .paragrafo{
+        width: 400px;
+        height: 300px;
+    }
+    .paragrafo p{
+        font-size: 16px;
+    }
+    form{
+        height: 700px;
+        width: 300px;
+    }
+    form input{
+        height: 50px;
+        width: 250px;
+        border-radius: 7px;
+    }
+    form textarea{
+        height: 150px;
+        width: 250px;
+        border-radius: 10px;
+        border: none;
+        font-size: 15px;
+    }
+    form button{
+        height: 50px;
+        width: 250px;
+        border-radius: 7px;
+    }
+    form label{
+        font-size: 15px;
+        text-align: center;
+    }
+    footer h3{
+        font-size: 15px;
+        text-align: center;
+    }
+}
+@media(max-width: 320px){
+    nav .titulo_home{
+        font-size: 25px;
+    }
+    .titulo_pagina{
+        font-size: 22px;
+    }
+    .paragrafo{
+        width: 400px;
+        height: 300px;
+    }
+    .paragrafo p{
+        font-size: 15px;
+    }
+    form{
+        height: 700px;
+        width: 300px;
+    }
+    form input{
+        height: 50px;
+        width: 250px;
+        border-radius: 7px;
+    }
+    form textarea{
+        height: 150px;
+        width: 250px;
+        border-radius: 10px;
+        border: none;
+        font-size: 15px;
+    }
+    form button{
+        height: 50px;
+        width: 250px;
+        border-radius: 7px;
+    }
+    form label{
+        font-size: 15px;
+        text-align: center;
+    }
+    footer h3{
+        font-size: 15px;
+        text-align: center;
+    }
+}
